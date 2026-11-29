@@ -14,6 +14,7 @@
 
 Designed and developed by **Hashim Hilal**
 <img width="1293" height="825" alt="image" src="https://github.com/user-attachments/assets/4809f52a-d82e-48d0-8a25-c876d0dd2a50" />
+<img width="920" height="411" alt="image" src="https://github.com/user-attachments/assets/a5bb88c5-a514-486a-8905-9b60e23264d9" />
 
 </div>
 
