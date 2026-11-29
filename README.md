@@ -8,7 +8,7 @@
 
 **Stay focused. Stay productive. Keep your AI by your side.**
 
-[![Download](https://img.shields.io/badge/Download-Get%20Started-0f766e?style=for-the-badge)](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/main.zip)
+[![Download](https://img.shields.io/badge/Download-Get%20Started-0f766e?style=for-the-badge)](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest)
 
 **ChatGPT · Claude · Gemini**
 
@@ -60,15 +60,36 @@ Designed and developed by **Hashim Hilal**.
 
 ## 🚀 Get started in four easy steps
 
-### 1. Download the assistant
+### 1. Download and extract the assistant
 
-[**Download Always-On-AI-Assistant (ZIP)**](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/main.zip)
+**A. Download the latest release**
 
-Extract the downloaded ZIP file into a folder you can easily find. Keep this folder after installation.
+Click the green **Download — Get Started** button at the top of this page, or [open the latest release here](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest).
 
-### 2. Add it to your browser
+On the release page, scroll down to **Assets** (expand it if necessary). Choose **one** of the following files:
 
-Open Chrome, Edge or Brave on your computer, copy the matching address below into your browser's address bar, and press Enter.
+| Download option | Recommended for |
+| --- | --- |
+| **Source code (zip)** | Windows, macOS and Linux — easiest option for most users |
+| **Source code (tar.gz)** | macOS and Linux, or Windows with a compatible archive utility |
+
+You only need one archive. Both contain the same extension. The file will normally appear in your **Downloads** folder.
+
+**B. Extract the downloaded file**
+
+| Operating system | How to extract |
+| --- | --- |
+| **Windows** | Open File Explorer → Downloads. Right-click the ZIP file → **Extract All…** → choose a destination → **Extract**. For a TAR.GZ archive, use a compatible archive utility (or download the ZIP instead). |
+| **macOS** | Open Finder → Downloads. Double-click the ZIP or TAR.GZ file to extract it with Archive Utility. If your browser has already extracted it, simply locate the resulting folder. |
+| **Linux** | Open your file manager → Downloads. Right-click the ZIP or TAR.GZ file → **Extract Here** (or **Extract To…**), using your desktop's archive manager. |
+
+Move the extracted **Always-On-AI-Assistant** folder to a convenient permanent location, such as Documents. Open it and check that it contains a file named `manifest.json` alongside the `src` and `assets` folders.
+
+> **Important:** Do not select the compressed ZIP or TAR.GZ file in your browser. You must select the extracted folder containing `manifest.json`. If extraction creates a folder inside another folder, choose the inner folder containing that file. Keep the installed folder in place after setup.
+
+### 2. Add the extracted folder to your browser
+
+Open **Chrome**, **Microsoft Edge** or **Brave**. Copy the matching address below into the browser's address bar and press Enter.
 
 | Browser | Address |
 | --- | --- |
@@ -76,12 +97,16 @@ Open Chrome, Edge or Brave on your computer, copy the matching address below int
 | Microsoft Edge | `edge://extensions` |
 | Brave | `brave://extensions` |
 
-1. Turn on **Developer mode**.
+1. On the Extensions page, switch **Developer mode** on.
 2. Click **Load unpacked**.
-3. Select the extracted Always-On-AI-Assistant folder (the one containing `manifest.json`).
-4. Open your browser's Extensions menu (the puzzle-piece icon) and pin **Always-On-AI-Assistant** to the toolbar.
+3. In the folder picker, navigate to the location where you extracted Always-On-AI-Assistant.
+4. Select the **Always-On-AI-Assistant folder containing `manifest.json`** and click **Select Folder** or **Open**, depending on your operating system.
+5. Confirm that **Always-On-AI-Assistant** appears in your installed extensions and is enabled.
+6. Open the browser's Extensions menu (the puzzle-piece icon) and pin **Always-On-AI-Assistant** to your toolbar, or use your browser's equivalent pin/show option.
 
-That's it! No coding or extra installation tools required.
+That's it! No coding, command-line tools or separate installer required.
+
+**Having trouble?** If the browser reports a missing or unreadable manifest, check that you selected the extracted folder containing `manifest.json`, not the archive or its outer parent folder. If a managed work or school browser blocks Developer mode, contact your administrator.
 
 ### 3. Open your AI companion
 
@@ -129,7 +154,7 @@ Compact mode also applies to regular tabs for supported AI websites. If a websit
 
 ## 🔄 Updating your assistant
 
-Download the latest ZIP using the link above, replace the files in your existing extracted folder, open your browser's Extensions page and click the reload button on Always-On-AI-Assistant. Refresh any open AI windows.
+Open the [latest release](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest), download either archive and extract it as described above. Replace the files in your existing installed extension folder with the new extracted files (keep the same folder path). Open your browser's Extensions page, click the reload button on Always-On-AI-Assistant, and refresh any open AI windows.
 
 ---
 
