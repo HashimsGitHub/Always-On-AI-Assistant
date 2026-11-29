@@ -1,0 +1,32 @@
+/* Scoped, reversible overrides. Avoid hiding generic headers inside messages. */
+html[data-cao-compact][data-cao-provider="chatgpt"] :is(#stage-slideover-sidebar,#sidebar,[data-testid="sidebar"],[data-testid="conversation-sidebar"],nav[aria-label="Chat history"],#page-header,[data-testid="model-switcher-dropdown-button"],[data-testid="upgrade-button"],[data-testid="composer-footer"]) {
+  display:none!important;
+}
+html[data-cao-compact][data-cao-provider="chatgpt"] :is(main,#thread,[data-testid="conversation-turn-list"]) {
+  min-width:0!important;max-width:none!important;width:100%!important;
+}
+html[data-cao-compact][data-cao-provider="chatgpt"] :is(main [data-message-author-role],main [data-testid^="conversation-turn-"]) {
+  max-width:100%!important;overflow-wrap:anywhere;
+}
+html[data-cao-compact][data-cao-provider="claude"] :is(nav[aria-label="Sidebar"],nav[aria-label="Chat history"],[data-testid="sidebar"],[data-testid="chat-sidebar"],[data-testid="chat-header"],[data-testid="model-selector"],[data-testid="upgrade-banner"],[data-testid="chat-disclaimer"],header:has([data-testid="chat-menu-trigger"])) {
+  display:none!important;
+}
+html[data-cao-compact][data-cao-provider="claude"] :is(main,[data-testid="chat-content"],[data-testid="chat-input-container"]) {
+  min-width:0!important;max-width:none!important;width:100%!important;
+}
+html[data-cao-compact][data-cao-provider="gemini"] :is(bard-sidenav,side-navigation-content,top-bar,app-top-bar,[data-testid="model-selector"],[data-testid="upgrade-banner"],hallucination-disclaimer,disclaimer) {
+  display:none!important;
+}
+html[data-cao-compact][data-cao-provider="gemini"] :is(main,chat-window,chat-window-content,conversation-container,input-container,rich-textarea) {
+  min-width:0!important;max-width:none!important;width:100%!important;
+}
+html[data-cao-compact] :is(main,[role="main"]) { margin-inline:0!important; }
+html[data-cao-compact] :is(main,[role="main"]) :is(pre,table) {max-width:100%;overflow-x:auto;}
+html[data-cao-dim] body {opacity:.84!important;}
+@media(max-width:600px) {
+  html[data-cao-compact][data-cao-provider="chatgpt"] :is(main [class*="thread-content"],main [data-testid^="conversation-turn-"]) {padding-inline:8px!important;}
+  html[data-cao-compact][data-cao-provider="claude"] :is(main,[data-testid="chat-content"]) {padding-inline:8px!important;}
+  html[data-cao-compact][data-cao-provider="gemini"] :is(conversation-container,input-container) {padding-inline:8px!important;}
+}
+/* Reserve room for the overlay without modifying the provider's composer. */
+html[data-cao-compact] #cao-overlay {position:fixed!important;}

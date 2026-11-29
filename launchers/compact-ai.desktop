@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Compact AI Overlay
+Comment=Launch Claude in a compact AI window
+Exec=/bin/sh "/ABSOLUTE/PATH/Always-On-AI-Assistant/launchers/launch-linux.sh" claude
+Icon=/ABSOLUTE/PATH/Always-On-AI-Assistant/assets/icon128.png
+Terminal=false
+Categories=Utility;Network;
