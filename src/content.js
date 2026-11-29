@@ -18,7 +18,7 @@
   async function save(patch) {
     state = {...state,...patch}; apply();
     try { await chrome.storage.local.set(patch); }
-    catch (error) { console.warn('Compact AI Overlay: could not save preferences',error); }
+    catch (error) { console.warn('Always-On-AI-Assistant: could not save preferences',error); }
   }
   function close() { if (panel) panel.hidden = true; if (toggle) toggle.setAttribute('aria-expanded','false'); }
   function mount() {
@@ -45,10 +45,10 @@
       hr {border:0;border-top:1px solid #8884;}
     `;
     toggle = document.createElement('button');
-    toggle.id='burger'; toggle.textContent='☰'; toggle.title='Compact AI Overlay settings';
+    toggle.id='burger'; toggle.textContent='☰'; toggle.title='Always-On-AI-Assistant settings';
     toggle.setAttribute('aria-label',toggle.title); toggle.setAttribute('aria-expanded','false'); toggle.setAttribute('aria-controls','cao-menu');
     panel = document.createElement('section'); panel.id='cao-menu'; panel.hidden=true; panel.setAttribute('aria-label','Overlay settings');
-    const title=document.createElement('strong'); title.textContent='Compact AI Overlay';
+    const title=document.createElement('strong'); title.textContent='Always-On-AI-Assistant';
     mode=document.createElement('button'); mode.addEventListener('click',()=>{save({compact:!state.compact});close();});
     const hint=document.createElement('small'); hint.textContent='Alt + Shift + C';
     panel.append(title,mode,hint,document.createElement('hr'));

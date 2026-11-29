@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Compact AI Overlay",
-  "version": "1.0.0",
-  "description": "Minimal AI chat windows using your existing browser sessions.",
+  "name": "Always-On-AI-Assistant",
+  "version": "1.0.1",
+  "description": "Developer: Hashim Hilal. Minimal AI chat windows using your existing browser sessions.",
   "permissions": [
     "storage"
   ],
@@ -33,5 +33,6 @@
       ],
       "run_at": "document_start"
     }
-  ]
+  ],
+  "author": "Hashim Hilal"
 }

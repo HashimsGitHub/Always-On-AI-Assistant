@@ -1,4 +1,6 @@
-# Compact AI Overlay
+# Always-On-AI-Assistant
+
+**Developer: Hashim Hilal**
 
 A dependency-free Manifest V3 extension and desktop launcher toolkit for ChatGPT, Claude and Gemini. Use your existing browser login; no API keys, account proxy, server, npm or compilation.
 
