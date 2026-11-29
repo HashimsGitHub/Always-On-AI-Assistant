@@ -1,0 +1,32 @@
+Always-On-AI-Assistant — Source-Available Licence
+Version 1.0
+
+Copyright (c) 2026 Hashim Hilal. All rights reserved except as expressly granted below.
+
+1. Scope
+This licence applies to the software, source code, documentation and artwork in this repository to the extent Hashim Hilal owns or is authorised to license the relevant rights (the Software). Third-party materials, services and marks remain subject to their respective owners' rights and terms.
+
+2. Permitted use
+You may download, install, run and make reasonable local copies of the Software without charge for your own personal, educational or internal workplace use, including ordinary professional productivity. You may inspect the source and make private modifications for those purposes. You may share links to the official project and submit feedback, bug reports and improvements. Retain existing copyright and licence notices in copies and modifications.
+
+3. Collaboration
+You may fork the repository on GitHub and modify it to propose improvements to the official project through pull requests. GitHub's applicable terms governing public repositories, including rights to view and fork through the service, are not restricted by this licence. Contributors retain ownership of their contributions unless separately agreed in writing. By intentionally submitting a contribution for inclusion, you grant Hashim Hilal a nonexclusive, worldwide, royalty-free, perpetual licence to use, reproduce, modify, distribute and sublicense that contribution as part of the project, including under future licence terms. Submit only material you have the right to contribute.
+
+4. Reserved rights and restrictions
+Except as expressly permitted above, required by applicable law, permitted by GitHub's terms, or separately authorised in writing by the relevant rights holder, you may not:
+- Publish, distribute, sell, rent, sublicense or otherwise supply copies or derivative versions of the Software to others, whether free or paid.
+- Incorporate protected portions of the Software into another distributed product or service.
+- Commercially exploit the Software itself, including selling copies or providing it as a hosted or white-label product. Ordinary use as a productivity tool at work remains permitted under section 2.
+- Remove or falsify copyright notices, misrepresent authorship, or rebrand copied material as your own product.
+
+No trademark licence or endorsement is granted. All rights not expressly granted are reserved. These restrictions do not extend to independently developed work that does not infringe protected rights, or to uses permitted by non-excludable law.
+
+5. Warranty and liability
+To the extent permitted by law, the Software is provided as is, without warranties, and the rights holders are not liable for loss or damage arising from its use. Nothing in this licence excludes, restricts or modifies any rights, guarantees or remedies that cannot lawfully be excluded, including under applicable Australian consumer law.
+
+6. Termination and permissions
+Permissions under this licence terminate upon material breach, subject to applicable law. For separate distribution, commercial licensing or other permissions, contact the project owner via https://github.com/HashimsGitHub.
+
+Official project: https://github.com/HashimsGitHub/Always-On-AI-Assistant
+
+This is a source-available licence, not an OSI-approved open-source licence.

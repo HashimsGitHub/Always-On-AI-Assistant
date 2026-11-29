@@ -157,6 +157,16 @@ Compact mode also applies to regular tabs for supported AI websites. If a websit
 
 Open the [latest release](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest), download either archive and extract it as described above. Replace the files in your existing installed extension folder with the new extracted files (keep the same folder path). Open your browser's Extensions page, click the reload button on Always-On-AI-Assistant, and refresh any open AI windows.
 
+## 🔒 Licence, copyright and collaboration
+
+**Copyright © 2026 Hashim Hilal. All rights reserved except as expressly granted in the licence.**
+
+Always-On-AI-Assistant is free to use for personal, educational and internal workplace purposes. The source is available to inspect, and contributions through the official project are welcome.
+
+Unauthorised redistribution, selling or rebranding copied code as another product is restricted. Please retain the original copyright and developer attribution. For other permissions, contact [Hashim Hilal](https://github.com/HashimsGitHub).
+
+[Read the source-available licence](LICENSE) · [Copyright and IP notice](COPYRIGHT.md) · [How to contribute](CONTRIBUTING.md)
+
 ---
 
 <div align="center">
