@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Always-On-AI-Assistant",
-  "version": "1.0.2",
-  "description": "Your AI Companion right where you needed it",
+  "version": "1.0.3",
+  "description": "Your AI Companion right where you needed it. Designed and developed by Hashim Hilal",
   "permissions": [
     "storage"
   ],

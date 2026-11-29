@@ -12,7 +12,7 @@
 
 **ChatGPT · Claude · Gemini**
 
-Created by **Hashim Hilal**
+Designed and developed by **Hashim Hilal**
 
 </div>
 
