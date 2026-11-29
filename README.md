@@ -39,6 +39,7 @@ Use the AI accounts you already have. No separate account or API key is needed. 
 Whether you're using a laptop, multiple monitors or an ultrawide display, Always-On-AI-Assistant fits naturally into your everyday workspace.
 
 Keep your favourite AI companion within sight while you work, study, code or create — without constantly switching tabs or windows.
+<img width="801" height="274" alt="image" src="https://github.com/user-attachments/assets/825b9a86-9f48-4552-87a3-38b05db7d88c" />
 
 | Your setup | Make the most of your screen |
 | --- | --- |
