@@ -34,6 +34,30 @@ Whether you're working, learning, creating or simply curious, your AI companion 
 
 Use the AI accounts you already have. No separate account or API key is needed. Your provider's usual subscription and usage limits still apply.
 
+## 🖥️ Your Workspace. Your AI. Your Way.
+
+Whether you're using a laptop, multiple monitors or an ultrawide display, Always-On-AI-Assistant fits naturally into your everyday workspace.
+
+Keep your favourite AI companion within sight while you work, study, code or create — without constantly switching tabs or windows.
+
+| Your setup | Make the most of your screen |
+| --- | --- |
+| 💻 Laptop or single monitor | Arrange your main application and AI companion side by side. |
+| 🖥️ Multiple monitors | Keep your AI companion on a second display while working on your primary screen. |
+| 🌄 Ultrawide monitor | Dedicate a small portion of your spacious desktop to your AI companion. |
+
+### One assistant. Multiple platforms. Endless possibilities.
+
+- 💻 **Windows · macOS · Linux** — enjoy the same core assistant features across operating systems.
+- 🌐 **Chrome · Edge · Brave** — use your favourite supported browser.
+- 💬 **ChatGPT · Claude · Gemini** — choose the AI companion that works best for you.
+
+No additional software is required for a side-by-side workspace, and no API keys or separate assistant account are needed. If you want the companion to float above overlapping or maximized applications, use your operating system's optional always-on-top feature.
+
+**More screen space. Less switching. More time for what matters.**
+
+Designed and developed by **Hashim Hilal**.
+
 ## 🚀 Get started in four easy steps
 
 ### 1. Download the assistant
