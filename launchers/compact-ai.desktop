@@ -2,7 +2,7 @@
 Version=1.0
 Type=Application
 Name=Always-On-AI-Assistant
-Comment=Launch Claude in a compact AI window
+Comment=Your AI Companion right where you needed it
 Exec=/bin/sh "/ABSOLUTE/PATH/Always-On-AI-Assistant/launchers/launch-linux.sh" claude
 Icon=/ABSOLUTE/PATH/Always-On-AI-Assistant/assets/icon128.png
 Terminal=false

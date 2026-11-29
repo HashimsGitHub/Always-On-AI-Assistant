@@ -1,80 +1,100 @@
+<div align="center">
+
+<img src="assets/icon128.png" alt="Always-On-AI-Assistant logo" width="96">
+
 # Always-On-AI-Assistant
 
-**Developer: Hashim Hilal**
+### Your AI Companion right where you needed it
 
-A dependency-free Manifest V3 extension and desktop launcher toolkit for ChatGPT, Claude and Gemini. Use your existing browser login; no API keys, account proxy, server, npm or compilation.
+**Stay focused. Stay productive. Keep your AI by your side.**
 
-## Install
+[![Download](https://img.shields.io/badge/Download-Get%20Started-0f766e?style=for-the-badge)](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/main.zip)
 
-1. Clone or download this repository and extract it.
-2. Open `chrome://extensions` (Chrome), `edge://extensions` (Edge) or `brave://extensions` (Brave).
-3. Enable Developer mode, click **Load unpacked**, and select the repository root (the directory containing manifest.json).
-4. In that same browser profile, sign in to chatgpt.com, claude.ai and gemini.google.com normally. Refresh any already-open provider tabs.
-5. Pin the extension through the browser Extensions menu, then click its icon and choose a provider. The extension creates a 420 × 680 popup.
-6. Use the floating ☰ menu to restore full UI, switch providers or enable dimming. Alt + Shift + C toggles compact mode when the page has keyboard focus. Settings are shared across supported pages in this browser profile and survive restarts.
+**ChatGPT · Claude · Gemini**
 
-Compact mode is on by default for all supported tabs, not just popups. Restore full UI for account settings, new chats or model selection. No message content or credentials are stored by the extension; only two local preferences. The providers still receive messages normally and their limits, terms and subscriptions apply.
+Created by **Hashim Hilal**
 
-## Launchers
+</div>
 
-The scripts use Chromium app-window mode, not a separately installed PWA or a headless browser. Install the extension in the browser/profile used by your launcher. No new user-data directory is created. Without a profile argument Chromium selects its usual profile; specify the directory (for example Default or Profile 1) when needed. Find it in chrome://version, edge://version or brave://version.
+---
 
-### Windows
+## ✨ Meet your everyday AI companion
 
-From a terminal in the repository root:
+Imagine writing an email, studying, coding or working on a spreadsheet with your favourite AI assistant right beside you. No more searching through browser tabs or constantly switching windows just to ask a quick question.
 
-```bat
-launchers\launch-windows.bat chatgpt
-launchers\launch-windows.bat gemini edge "Profile 1"
-```
+Always-On-AI-Assistant brings your favourite AI tools into a small, distraction-free chat window that you can keep above your other apps with your computer's always-on-top feature.
 
-PowerShell alternative:
+Whether you're working, learning, creating or simply curious, your AI companion is just a click away.
 
-```powershell
-.\launchers\launch-windows.ps1 -Provider claude -Browser chrome -Profile Default
-```
+| 🪟 Less switching | 💬 Your favourite AI | 🎯 More focus |
+| --- | --- | --- |
+| Keep a small chat window beside your work. | Choose ChatGPT, Claude or Gemini. | Enjoy a clean, compact conversation without unnecessary menus. |
 
-If execution policy blocks the downloaded scripts, inspect them and use Unblock-File for trusted downloaded files if appropriate, or use the toolbar popup instead. Do not change system-wide execution policy. The launcher searches standard installation directories.
+Use the AI accounts you already have. No separate account or API key is needed. Your provider's usual subscription and usage limits still apply.
 
-For always-on-top, install Microsoft PowerToys, enable Always On Top, focus the overlay window, and press **Win + Ctrl + T**. Press again to unpin. Create a shortcut to the BAT file if desired.
+## 🚀 Get started in four easy steps
 
-### Linux
+### 1. Download the assistant
 
-```sh
-chmod +x launchers/launch-linux.sh
-./launchers/launch-linux.sh chatgpt
-./launchers/launch-linux.sh claude brave-browser "Profile 1"
-```
+[**Download Always-On-AI-Assistant (ZIP)**](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/main.zip)
 
-Edit launchers/compact-ai.desktop: replace both /ABSOLUTE/PATH placeholders with the actual parent directory of the clone. Copy it to ~/.local/share/applications/ to appear in your launcher. On desktops supporting it, right-click the window title bar (or Alt+Space) and choose Always on Top / Keep Above Others. Availability depends on the desktop compositor and window manager.
+Extract the downloaded ZIP file into a folder you can easily find. Keep this folder after installation.
 
-### macOS
+### 2. Add it to your browser
 
-```sh
-chmod +x launchers/launch-macos.command
-./launchers/launch-macos.command gemini chrome
-./launchers/launch-macos.command claude edge "Profile 1"
-```
+Open Chrome, Edge or Brave on your computer, copy the matching address below into your browser's address bar, and press Enter.
 
-Double-click the command file in Finder for the default Claude/Chrome configuration. macOS does not generally provide a native always-on-top control for arbitrary Chromium windows. A third-party window utility that specifically supports floating standard windows is needed, if compatible with your macOS version; otherwise use Split View or a separate Space.
+| Browser | Address |
+| --- | --- |
+| Google Chrome | `chrome://extensions` |
+| Microsoft Edge | `edge://extensions` |
+| Brave | `brave://extensions` |
 
-## Browser limitations
+1. Turn on **Developer mode**.
+2. Click **Load unpacked**.
+3. Select the extracted Always-On-AI-Assistant folder (the one containing `manifest.json`).
+4. Open your browser's Extensions menu (the puzzle-piece icon) and pin **Always-On-AI-Assistant** to the toolbar.
 
-Toolbar popups have more reliable same-window cross-provider navigation than installed, origin-scoped PWAs. The menu uses same-tab location.assign; Chromium may redirect cross-origin app-window navigation into a normal browser tab or expose an origin bar. App mode can retain OS title bars and window size can be adjusted or ignored by the window manager. Dimming is page opacity, not native transparent desktop glass. Always-on-top is an OS/window-manager feature, not a capability of MV3.
+That's it! No coding or extra installation tools required.
 
-Provider sites change frequently; semantic selectors in src/styles.css are best-effort, not guaranteed across every locale or provider rollout. Use the full UI switch if login, a dialog, or the composer is obscured. The observer restores the overlay if a SPA replaces its body; CSS applies to new matching nodes automatically. No polling, scraping, prompt interception or remote code.
+### 3. Open your AI companion
 
-## Manual acceptance checks
+1. Click the Always-On-AI-Assistant icon in your browser toolbar.
+2. Choose **ChatGPT**, **Claude** or **Gemini**.
+3. Sign in to your usual AI account if prompted.
 
-In Chrome, Edge and Brave, repeat on Windows, Linux and macOS where available:
-- Load unpacked without errors; verify icons and popup.
-- Sign in normally and launch each of the three providers from the toolbar.
-- At 420px and 400px width, send a prompt, scroll and attach a file; verify input and thread remain usable.
-- Toggle full mode using menu and keyboard; verify navigation and model controls return.
-- Reload and start a new chat; verify settings persist and only one menu exists.
-- Switch providers; check whether browser app-window origin restrictions apply.
-- Toggle dim, focus another window and return; verify opacity restores.
-- Test each platform launcher and optional profile argument.
-- Pin using your operating system's supported method.
+A small chat window opens, ready to help. Resize it or move it to a comfortable spot on your screen.
 
-This is an initial implementation; live logged-in provider/browser/OS acceptance testing is required before calling it production-verified.
+### 4. Keep it above your work
+
+**Windows:** Install [Microsoft PowerToys](https://learn.microsoft.com/windows/powertoys/install), enable **Always On Top**, select your assistant window and press **Win + Ctrl + T**. Press the same keys again to unpin it.
+
+**Linux:** Right-click the assistant's title bar (or try Alt + Space) and choose **Always on Top** or **Keep Above Others**, if your desktop supports it.
+
+**macOS:** You can position the assistant beside your work or use Split View where supported. Keeping arbitrary browser windows above every other app requires a compatible third-party window utility.
+
+> The assistant opens as a compact window automatically. Keeping it above other apps requires the appropriate always-on-top option for your computer.
+
+## 🎛️ Make it yours
+
+Click the **☰** button at the top-right of your AI window to switch between compact and full views, choose another AI provider or dim the window when you are not using it.
+
+Press **Alt + Shift + C** while the chat window is focused to switch between compact and full views. Your preferences are remembered. Use full view whenever you need account settings, chat history or model selection.
+
+Compact mode also applies to regular tabs for supported AI websites. If a website changes its layout or a control is missing, restore full view and refresh the page. Depending on your browser, switching providers may occasionally open a regular browser tab.
+
+## 🔄 Updating your assistant
+
+Download the latest ZIP using the link above, replace the files in your existing extracted folder, open your browser's Extensions page and click the reload button on Always-On-AI-Assistant. Refresh any open AI windows.
+
+---
+
+<div align="center">
+
+**Your AI Companion right where you needed it**
+
+Designed and developed by **Hashim Hilal**
+
+[⭐ Star this project](https://github.com/HashimsGitHub/Always-On-AI-Assistant) · [Share feedback](https://github.com/HashimsGitHub/Always-On-AI-Assistant/issues)
+
+</div>
