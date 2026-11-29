@@ -67,15 +67,33 @@ That's it! No coding or extra installation tools required.
 
 A small chat window opens, ready to help. Resize it or move it to a comfortable spot on your screen.
 
-### 4. Keep it above your work
+### 4. Arrange your workspace
 
-**Windows:** Install [Microsoft PowerToys](https://learn.microsoft.com/windows/powertoys/install), enable **Always On Top**, select your assistant window and press **Win + Ctrl + T**. Press the same keys again to unpin it.
+The easiest way to keep your AI companion visible is to give it its own space on your screen. No extra software is required for this setup.
 
-**Linux:** Right-click the assistant's title bar (or try Alt + Space) and choose **Always on Top** or **Keep Above Others**, if your desktop supports it.
+1. Move your AI companion to the left or right edge of your screen.
+2. If your main application is maximized, click its **Restore Down** button (or exit full-screen mode).
+3. Resize your main application so it sits beside the assistant without covering it.
+4. Use your computer's window snapping or tiling feature if you prefer a neat side-by-side layout.
 
-**macOS:** You can position the assistant beside your work or use Split View where supported. Keeping arbitrary browser windows above every other app requires a compatible third-party window utility.
+| Your main application | Your AI companion |
+| --- | --- |
+| Email, documents, spreadsheets, coding or browsing | ChatGPT, Claude or Gemini |
+| Most of your screen | A small space on the side |
 
-> The assistant opens as a compact window automatically. Keeping it above other apps requires the appropriate always-on-top option for your computer.
+**Tip:** On Windows, try **Win + Left Arrow** or **Win + Right Arrow** to snap a window, then adjust the layout to suit your screen. On macOS and Linux, use the available window tiling controls or resize the windows manually.
+
+You can now work in your main application and ask your AI companion questions without constantly switching tabs or windows.
+
+#### Optional: Keep your companion above other windows
+
+If you prefer to maximize your other applications and have your AI companion float over them, you can use an always-on-top feature:
+
+- **Windows:** Install [Microsoft PowerToys](https://learn.microsoft.com/windows/powertoys/install), enable **Always On Top**, select your assistant window and press **Win + Ctrl + T**. Press again to unpin.
+- **Linux:** Right-click the assistant's title bar (or try Alt + Space) and choose **Always on Top** or **Keep Above Others**, if supported.
+- **macOS:** A compatible third-party window utility is required to keep arbitrary browser windows above other apps.
+
+> The assistant opens in a separate compact window. It may move behind other windows when you click elsewhere unless it is pinned. A side-by-side layout keeps it visible without any additional tools.
 
 ## 🎛️ Make it yours
 
