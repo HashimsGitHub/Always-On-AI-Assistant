@@ -30,3 +30,7 @@ html[data-cao-dim] body {opacity:.84!important;}
 }
 /* Reserve room for the overlay without modifying the provider's composer. */
 html[data-cao-compact] #cao-overlay {position:fixed!important;}
+
+/* Experimental provider layouts: narrow, reversible semantic rules only. */
+html[data-cao-compact]:is([data-cao-provider="grok"],[data-cao-provider="copilot"],[data-cao-provider="mistral"],[data-cao-provider="deepseek"]) :is(nav[aria-label="Chat history"],nav[aria-label="Conversation history"],aside[aria-label="Chat history"],[data-testid="conversation-sidebar"],[data-testid="chat-history-sidebar"]) {display:none!important;}
+html[data-cao-compact]:is([data-cao-provider="grok"],[data-cao-provider="copilot"],[data-cao-provider="mistral"],[data-cao-provider="deepseek"]) :is(main,[role="main"]) {min-width:0!important;max-width:none!important;width:100%!important;}

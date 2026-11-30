@@ -1,10 +1,10 @@
 param(
-  [ValidateSet('claude','chatgpt','gemini')][string]$Provider='claude',
+  [ValidateSet('claude','chatgpt','gemini','grok','copilot','mistral','deepseek')][string]$Provider='claude',
   [ValidateSet('auto','chrome','edge','brave')][string]$Browser='auto',
   [string]$Profile=''
 )
 $ErrorActionPreference='Stop'
-$urls=@{claude='https://claude.ai/';chatgpt='https://chatgpt.com/';gemini='https://gemini.google.com/'}
+$urls=@{claude='https://claude.ai/';chatgpt='https://chatgpt.com/';gemini='https://gemini.google.com/';grok='https://grok.com/';copilot='https://copilot.microsoft.com/';mistral='https://chat.mistral.ai/';deepseek='https://chat.deepseek.com/'}
 $paths=@{chrome='Google\Chrome\Application\chrome.exe';edge='Microsoft\Edge\Application\msedge.exe';brave='BraveSoftware\Brave-Browser\Application\brave.exe'}
 $choices=if($Browser -eq 'auto'){@('chrome','edge','brave')}else{@($Browser)}
 $exe=$null

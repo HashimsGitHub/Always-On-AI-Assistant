@@ -10,7 +10,7 @@
 
 [![Download](https://img.shields.io/badge/Download-Get%20Started-0f766e?style=for-the-badge)](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest)
 
-**ChatGPT · Claude · Gemini**
+**ChatGPT · Claude · Gemini · Grok · Copilot · Mistral Vibe · DeepSeek**
 
 Designed and developed by **Hashim Hilal**
 <img width="1293" height="825" alt="image" src="https://github.com/user-attachments/assets/4809f52a-d82e-48d0-8a25-c876d0dd2a50" />
@@ -30,7 +30,7 @@ Whether you're working, learning, creating or simply curious, your AI companion 
 
 | 🪟 Less switching | 💬 Your favourite AI | 🎯 More focus |
 | --- | --- | --- |
-| Keep a small chat window beside your work. | Choose ChatGPT, Claude or Gemini. | Enjoy a clean, compact conversation without unnecessary menus. |
+| Keep a small chat window beside your work. | Choose ChatGPT, Claude, Gemini, Grok, Copilot, Mistral Vibe or DeepSeek. | Enjoy a clean, compact conversation without unnecessary menus. |
 
 Use the AI accounts you already have. No separate account or API key is needed. Your provider's usual subscription and usage limits still apply.
 
@@ -51,13 +51,17 @@ Keep your favourite AI companion within sight while you work, study, code or cre
 
 - 💻 **Windows · macOS · Linux** — enjoy the same core assistant features across operating systems.
 - 🌐 **Chrome · Edge · Brave** — use your favourite supported browser.
-- 💬 **ChatGPT · Claude · Gemini** — choose the AI companion that works best for you.
+- 💬 **ChatGPT · Claude · Gemini · Grok · Copilot · Mistral Vibe · DeepSeek** — choose the AI companion that works best for you.
 
 No additional software is required for a side-by-side workspace, and no API keys or separate assistant account are needed. If you want the companion to float above overlapping or maximized applications, use your operating system's optional always-on-top feature.
 
 **More screen space. Less switching. More time for what matters.**
 
 Designed and developed by **Hashim Hilal**.
+
+## 🧪 Feature preview: seven AI companions
+
+This branch adds Grok, Microsoft Copilot (consumer web chat), Mistral Vibe (formerly Le Chat), and DeepSeek. New compact layouts are experimental and require signed-in testing. Enterprise Microsoft 365 Copilot is not included. Download this branch for testing, not the stable release: [Feature preview ZIP](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/feature/add-more-ai-providers.zip).
 
 ## 🚀 Get started in four easy steps
 
@@ -112,7 +116,7 @@ That's it! No coding, command-line tools or separate installer required.
 ### 3. Open your AI companion
 
 1. Click the Always-On-AI-Assistant icon in your browser toolbar.
-2. Choose **ChatGPT**, **Claude** or **Gemini**.
+2. Choose any of the seven AI providers.
 3. Sign in to your usual AI account if prompted.
 
 A small chat window opens, ready to help. Resize it or move it to a comfortable spot on your screen.
@@ -128,7 +132,7 @@ The easiest way to keep your AI companion visible is to give it its own space on
 
 | Your main application | Your AI companion |
 | --- | --- |
-| Email, documents, spreadsheets, coding or browsing | ChatGPT, Claude or Gemini |
+| Email, documents, spreadsheets, coding or browsing | ChatGPT, Claude, Gemini, Grok, Copilot, Mistral Vibe or DeepSeek |
 | Most of your screen | A small space on the side |
 
 **Tip:** On Windows, try **Win + Left Arrow** or **Win + Right Arrow** to snap a window, then adjust the layout to suit your screen. On macOS and Linux, use the available window tiling controls or resize the windows manually.

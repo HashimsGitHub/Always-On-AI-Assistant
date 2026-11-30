@@ -1,5 +1,5 @@
 'use strict';
-const providers={"ChatGPT":"https://chatgpt.com/","Claude":"https://claude.ai/","Gemini":"https://gemini.google.com/"};
+const providers={"ChatGPT":"https://chatgpt.com/","Claude":"https://claude.ai/","Gemini":"https://gemini.google.com/","Grok":"https://grok.com/","Copilot":"https://copilot.microsoft.com/","Mistral Vibe":"https://chat.mistral.ai/","DeepSeek":"https://chat.deepseek.com/"};
 const defaults={compact:true,dim:false};
 const status=document.getElementById('status');
 const report=error=>{status.textContent=error.message || String(error);};
