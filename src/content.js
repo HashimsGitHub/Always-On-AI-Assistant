@@ -1,9 +1,9 @@
 (() => {
   'use strict';
   const host = location.hostname;
-  const provider = {'chatgpt.com':'chatgpt','claude.ai':'claude','gemini.google.com':'gemini'}[host];
+  const provider = {"chatgpt.com":"chatgpt","claude.ai":"claude","gemini.google.com":"gemini","grok.com":"grok","copilot.microsoft.com":"copilot","chat.mistral.ai":"mistral","chat.deepseek.com":"deepseek","copilot.com":"copilot"}[host];
   if (!provider) return;
-  const urls = {"ChatGPT":"https://chatgpt.com/","Claude":"https://claude.ai/","Gemini":"https://gemini.google.com/"};
+  const urls = {"ChatGPT":"https://chatgpt.com/","Claude":"https://claude.ai/","Gemini":"https://gemini.google.com/","Grok":"https://grok.com/","Copilot":"https://copilot.microsoft.com/","Mistral Vibe":"https://chat.mistral.ai/","DeepSeek":"https://chat.deepseek.com/"};
   const defaults = {compact:true, dim:false};
   let state = {...defaults}, root, panel, toggle, mode, dim, pending = false;
   const apply = () => {
@@ -35,7 +35,7 @@
       button,a { cursor:pointer; }
       button:focus-visible,a:focus-visible,input:focus-visible { outline:2px solid #14b8a6; outline-offset:2px; }
       #burger { width:36px;height:36px;border-radius:12px;border:1px solid #8886;background:light-dark(#ffffffe8,#242424e8);color:light-dark(#202124,#eee);box-shadow:0 2px 12px #0002;backdrop-filter:blur(12px);font-size:20px; }
-      section { position:absolute;right:0;top:44px;width:min(245px,calc(100vw - 20px));padding:12px;border:1px solid #8885;border-radius:14px;background:light-dark(#fff,#222);color:light-dark(#202124,#eee);box-shadow:0 8px 30px #0003; }
+      section { position:absolute;right:0;top:44px;width:min(245px,calc(100vw - 20px));padding:12px;max-height:calc(100vh - 60px);overflow-y:auto;border:1px solid #8885;border-radius:14px;background:light-dark(#fff,#222);color:light-dark(#202124,#eee);box-shadow:0 8px 30px #0003; }
       section[hidden] {display:none!important;}
       strong {display:block;margin-bottom:10px;}
       section button,section a {display:block;width:100%;text-align:left;border:0;background:transparent;text-decoration:none;padding:9px;border-radius:7px;}
@@ -54,7 +54,7 @@
     panel.append(title,mode,hint,document.createElement('hr'));
     for (const [name,url] of Object.entries(urls)) {
       const link=document.createElement('a'); link.href=url; link.textContent=name;
-      if (new URL(url).hostname===host) link.setAttribute('aria-current','page');
+      if (({"chatgpt.com":"chatgpt","claude.ai":"claude","gemini.google.com":"gemini","grok.com":"grok","copilot.microsoft.com":"copilot","chat.mistral.ai":"mistral","chat.deepseek.com":"deepseek","copilot.com":"copilot"})[new URL(url).hostname]===provider) link.setAttribute('aria-current','page');
       link.addEventListener('click',e=>{e.preventDefault();location.assign(url);});
       panel.append(link);
     }

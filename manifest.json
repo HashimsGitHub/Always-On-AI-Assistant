@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Always-On-AI-Assistant",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "description": "Your AI Companion right where you needed it. Designed and developed by Hashim Hilal",
   "permissions": [
     "storage"
@@ -23,7 +23,12 @@
       "matches": [
         "https://chatgpt.com/*",
         "https://claude.ai/*",
-        "https://gemini.google.com/*"
+        "https://gemini.google.com/*",
+        "https://grok.com/*",
+        "https://copilot.microsoft.com/*",
+        "https://chat.mistral.ai/*",
+        "https://chat.deepseek.com/*",
+        "https://copilot.com/*"
       ],
       "js": [
         "src/content.js"
