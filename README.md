@@ -6,6 +6,8 @@
 
 ### Your AI Companion right where you needed it
 
+**Version 1.1.0 — Seven AI Companions. One Workspace.**
+
 **Stay focused. Stay productive. Keep your AI by your side.**
 
 [![Download](https://img.shields.io/badge/Download-Get%20Started-0f766e?style=for-the-badge)](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest)
@@ -59,9 +61,21 @@ No additional software is required for a side-by-side workspace, and no API keys
 
 Designed and developed by **Hashim Hilal**.
 
-## 🧪 Feature preview: seven AI companions
+## 💬 Supported AI companions
 
-This branch adds Grok, Microsoft Copilot (consumer web chat), Mistral Vibe (formerly Le Chat), and DeepSeek. New compact layouts are experimental and require signed-in testing. Enterprise Microsoft 365 Copilot is not included. Download this branch for testing, not the stable release: [Feature preview ZIP](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/feature/add-more-ai-providers.zip).
+| AI assistant | Website |
+| --- | --- |
+| ChatGPT | [chatgpt.com](https://chatgpt.com/) |
+| Claude | [claude.ai](https://claude.ai/) |
+| Gemini | [gemini.google.com](https://gemini.google.com/) |
+| Grok | [grok.com](https://grok.com/) |
+| Microsoft Copilot | [copilot.microsoft.com](https://copilot.microsoft.com/) |
+| Mistral Vibe (formerly Le Chat) | [chat.mistral.ai](https://chat.mistral.ai/) |
+| DeepSeek | [chat.deepseek.com](https://chat.deepseek.com/) |
+
+Choose any of the seven assistants from the extension toolbar or floating menu. Microsoft Copilot support covers the consumer web chat, not enterprise Microsoft 365 Copilot. Provider accounts, subscriptions and workplace policies still apply.
+
+**Version 1.1.0:** The seven-provider version is available on the main branch. Until the v1.1.0 release is published, [download the updated main branch ZIP](https://github.com/HashimsGitHub/Always-On-AI-Assistant/archive/refs/heads/main.zip) to try all seven providers. The official release button above always opens the latest published release.
 
 ## 🚀 Get started in four easy steps
 
@@ -70,6 +84,8 @@ This branch adds Grok, Microsoft Copilot (consumer web chat), Mistral Vibe (form
 **A. Download the latest release**
 
 Click the green **Download — Get Started** button at the top of this page, or [open the latest release here](https://github.com/HashimsGitHub/Always-On-AI-Assistant/releases/latest).
+
+For all seven providers, select release v1.1.0 or newer, or use the main branch ZIP linked above if the new release is not yet published.
 
 On the release page, scroll down to **Assets** (expand it if necessary). Choose **one** of the following files:
 
