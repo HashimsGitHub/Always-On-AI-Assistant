@@ -40,8 +40,6 @@ Designed and developed by **Hashim Hilal**
 </div>
 
 
----
-
 ## ✨ Meet your everyday AI companion
 
 Imagine writing an email, studying, coding or working on a spreadsheet with your favourite AI assistant right beside you. No more searching through browser tabs or constantly switching windows just to ask a quick question.
